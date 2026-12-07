@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1 id="too1"></h1>
+
+<h1 id="push"></h1>
+<h1 id="pop"></h1>
+<h1 id="reduce"></h1>
+
+<input type="number" id="b" value="b">
+<input type="number" id="c" value="c">
+<button onclick="sm()">Нэмэх</button>
+<h1 id="result"></h1>
+
+<h1 id="forIn"></h1>
+
+<p><h1 id="randomToo"></h1></p>
+<h1>ih too: <span id="ihToo"></span></h1>
+<h1>baga too: <span id="bagaToo"></span></h1>
+
+<div id="div" style="width:100px; height: 100px; background-color:red "></div>
+    <button onclick="color()">өнгө солих</button>
+
+<h1 id="forOf"></h1>
+
+<h2 id="too2"></h2>
+<h2 id="too3"></h2>
+<h1>Их утга: <span id="max"></span></h1>
+
+<h1 id="splice"></h1>
+<h1 id="slice"></h1>
+<h1 id="indexOf"></h1>
+<script>
+    let too = "";
+
+    for(let i = 0; i < 10; i++){
+        let a = Math.floor(Math.random()*100)+1;
+        too = too + a + ",";
+    }
+     document.getElementById("too1").innerHTML= too;
+
+
+    let arr = [10, 20, 30, 40, 50];
+
+    arr.push(60);
+    document.getElementById("push").innerHTML = arr;
+
+    arr.pop();
+    document.getElementById("pop").innerHTML = arr;
+
+    let sum = arr.reduce((a,b) => a+b, 0);
+    document.getElementById("reduce").innerHTML = sum;
+
+
+    function sm(){
+    let b = Number(document.getElementById("b").value);
+    let c = Number(document.getElementById("c").value);
+    let d = b + c
+
+    document.getElementById("result").innerHTML = d;
+    }
+
+    
+    let t="Javascript";
+    let newText="";
+    for (let x in t){
+        if(t[x]!="a"){
+        newText += t[x];
+        } else {
+        newText += "f"
+    }}
+    document.getElementById("forIn").innerHTML = newText;
+
+
+    let randomToo=document.getElementById("randomToo");
+    let bagaToo=document.getElementById("bagaToo");
+    let ihToo=document.getElementById("ihToo");
+    let ar=[];
+    let max=0;
+    let min= 100;
+        for(let i=0; i<10; i++){
+        let t=Math.floor(Math.random()*100)+1;
+        ar.push(t);
+            if (max < ar[i]) {
+                max = ar[i] 
+            } else if (min > ar[i]){
+                min = ar[i]
+            }
+          }
+    randomToo.innerHTML= ar;
+    ihToo.innerHTML = max;
+    bagaToo.innerHTML = min;
+
+    function color(){
+        document.getElementById("div").style.backgroundColor="blue";
+    }
+
+    let txt="Javascript";
+    let newTxt="";
+    for( let x of txt){
+        if(x!="a"){
+           newTxt += x;
+
+    document.getElementById("forOf").innerHTML = newTxt
+        }}
+
+    let f = Math.floor(Math.random()*6)+1;
+    let g = Math.floor(Math.random()*6)+1;
+    document.getElementById("too2").innerHTML = f;
+    document.getElementById("too3").innerHTML = g;
+
+    let ih = Math.max(f, g);
+    document.getElementById("max").innerHTML= ih;
+    document.getElementById("max").style.color = "green";
+
+    let r = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    document.getElementById("slice").innerHTML = r.slice(7,11);
+    document.getElementById("indexOf").innerHTML = r.indexOf("Dec")
+    document.getElementById("splice").innerHTML = r.splice(7,4);
+
+    let utga="";
+    while(utga !="stop"){
+        utga= prompt("stop гэвэл зогсоно.");
+    }
+
+    for(let i=1; i<10; i++){
+        for(let j=0; j<i; j++){
+            document.write(i);
+        }
+        document.write("<br>");
+    }
+
+    for(let i=10; i>1; i++){
+       for(let j=1; j<i; j++){
+            document.write(i);
+        }
+        document.write("<br>")
+    }
+
+  
+</script>
+</body>
+</html>
