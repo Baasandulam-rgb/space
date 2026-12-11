@@ -5,316 +5,312 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<body>
 
-<body style="margin:0">
+<!-- Билет 1 -->
 
-<canvas id="myCanvas" width="500" height="500"
-style="border:1px solid black"></canvas>
+<h1 id="too1"></h1>
 
-<script >
+<h1 id="push"></h1>
+<h1 id="pop"></h1>
+<h1 id="reduce"></h1>
 
-var  canvas = document.getElementById("myCanvas");
-var  ctx = canvas.getContext("2d");
+<input type="number" id="b">
+<input type="number" id="c">
+<button onclick="sm()">Нэмэх</button>
+<h1 id="result"></h1>
 
-let x = 30, y = 30,  orgon = 60, ondor = 20;
+<h1 id="forIn"></h1>
 
-ctx.beginPath(); 
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
+<!-- Билет 2 -->
 
-ctx.fill();
-ctx.closePath();
+<p id="randomToo"></p>
+<h1>ih too: <span id="ihToo"></span></h1>
+<h1>baga too: <span id="bagaToo"></span></h1>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<div id="div" style="width:100px; height:100px; background-color:red"></div>
+<button onclick="color()">өнгө солих</button>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<h1 id="forOf"></h1>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<!-- Билет 3 -->
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<h2 id="too2"></h2>
+<h2 id="too3"></h2>
+<h1>Их утга: <span id="max"></span></h1>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<h1 id="splice"></h1>
+<h1 id="slice"></h1>
+<h1 id="indexOf"></h1>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<button onclick="stop()">While stop</button>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<!-- Билет 4 -->
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<h2 id="too4"></h2>
+<h2 id="too5"></h2>
+<h1>Бага утга: <span id="min"></span></h1>
 
-x = x + 80;
-if(x < 500) {
-    x = 30;
-    y = y + 40;
-}
+<h1 id="shift"></h1>
+<h1 id="unshift"></h1>
+<h1 id="lastIndexOf"></h1>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<!-- Билет 5 -->
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<h2 id="too6"></h2>
+<h1 id="solison" style="color:red"></h1>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<div id="for1"></div>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<!-- Билет 6 -->
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<h1 id="slice2"></h1>
+<h1 id="push2"></h1>
+<h1 id="pop2"></h1>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<input type="number" id="n1">
+<input type="number" id="n2">
+<button onclick="urjih()">Үржүүлэх</button>
+<h1 id="result2"></h1>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+<div id="for2"></div>
 
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
+<script>
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
+    // Билет 1.1 
 
-x = x + 80;
-if(x < 500) {
-    x = 30;
-    y = y + 40;
-}
+    let too = "";
 
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
-
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
-
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
-
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
-
-ctx.beginPath();
-ctx.rect(x, y, orgon, ondor);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-x = x + 80;
-if(x > 500) {
-    x = 30;
-    y = y + 40;
-}
-
-ctx.font = "16px Arial";
-ctx.fillStyle = "#0095DD";
-ctx.fillText("Оноо : " + 0, 20, 20);
-
-
-ctx.font = "16px Arial";
-ctx.fillStyle = "#0095DD";
-ctx.fillText("Амь: " + 3, 420, 20);
-
-
-ctx.beginPath();
-ctx.rect(200, 400, 80, 10);
-ctx.fillStyle = "#0095DD";
-ctx.fill();
-ctx.closePath();
-
-
-ctx.beginPath();
-ctx.arc(240, 390, 10, 0, 2 * 3.14, false);
-ctx.fillStyle = "yale";
-ctx.fill();
-ctx.closePath();
-
-function Bombog(x, y, radius) {
-    this.x = x;
-    this.y = y;
-    this.radius = radius;
-
-    this.zurah = function () {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.radius, 0, 2 * 3.14);
-        ctx.fillStyle = "#0095DD";
-        ctx.fill();
-        ctx.closePath();
+    for(let i = 0; i < 10; i++){
+        let a = Math.floor(Math.random()*100)+1;
+        too = too + a + ",";
     }
 
-    this.chiglelX = 1;
-    this.chiglelY = -1;
+    document.getElementById("too1").innerHTML = too;
 
-    this.hodloh = function () {
-        if (this.x + this.chiglelX > 500)
-            this.chiglelX = -this.chiglelX;
 
-        if (this.y + this.chiglelY < 0)
-            this.chiglelY = -this.chiglelY;
+    // Билет 1.2
 
-        if (this.x + this.chiglelX < 0)
-            this.chiglelX = -this.chiglelX;
+    let arr = [10, 20, 30, 40, 50];
 
-        if (this.y + this.chiglelY > 400)
-            this.chiglelY = -this.chiglelY;
+    arr.push(60);
+    document.getElementById("push").innerHTML = arr;
 
-        this.x = this.x + this.chiglelX;
-        this.y = this.y + this.chiglelY;
-        this.zurah();
+    arr.pop();
+    document.getElementById("pop").innerHTML = arr;
+
+    let sum = arr.reduce((a,b) => a+b, 0);
+    document.getElementById("reduce").innerHTML = sum;
+
+
+    // Билет 1.3 
+
+    function sm(){
+        let b = Number(document.getElementById("b").value);
+        let c = Number(document.getElementById("c").value);
+        let d = b + c;
+
+        document.getElementById("result").innerHTML = d;
     }
-}
 
 
-class Tsohiur extends Durvuljin {
-    constructor(x, y, orgon, ondor) {
-        super(x, y, orgon, ondor);
+    // Билет 1.4 - For in
+
+    let t = "Javascript";
+    let newText = "";
+
+    for(let x in t){
+        if(t[x] != "a"){
+            newText += t[x];
+        }
+        else{
+            newText += "f";
+        }
     }
 
-    hodloh(x) {
-        ctx.clearRect(this.x, this.y, this.orgon, this.ondor);
-        this.x = this.x + x;
-        this.zurah();
+    document.getElementById("forIn").innerHTML = newText;
+
+
+    // Билет 2.1 - Хамгийн их, бага утга
+
+    let randomToo = document.getElementById("randomToo");
+    let bagaToo = document.getElementById("bagaToo");
+    let ihToo = document.getElementById("ihToo");
+
+    let ar = [];
+    let max = 0;
+    let min = 100;
+
+    for(let i = 0; i < 10; i++){
+        let t = Math.floor(Math.random()*100)+1;
+        ar.push(t);
+
+        if(max < ar[i]){
+            max = ar[i];
+        }
+
+        if(min > ar[i]){
+            min = ar[i];
+        }
     }
-}
 
-let tsohiur = new Tsohiur(200, 400, 80, 10);
+    randomToo.innerHTML = ar;
+    ihToo.innerHTML = max;
+    bagaToo.innerHTML = min;
 
-let saaduud = [];
 
-for (let x = 30; x < 500; x += 80) {
-    for (let y = 30; y < 150; y += 40) {
-        let saad = new Durvuljin(x, y, 60, 20);
-        saaduud.push(saad);
+    // Билет 2.3 
+
+    function color(){
+        document.getElementById("div").style.backgroundColor = "blue";
     }
-}
 
-console.log(saaduud);
 
-// Зурах функц
+    // Билет 2.4 
 
-function zurah() {
-    ctx.clearRect(0, 0, 500, 500);
+    let txt = "Javascript";
+    let newTxt = "";
 
-    saaduud.forEach((saad, index) => {
-        if(bombog.x > saad.x && bombog.x < saad.x + saad.orgon
-        && bombog.y > saad.y && bombog.y < saad.y + saad.ondor)
-            saaduud.splice(index,1);
-        else saad.zurah();
-    });
-
-    bombog.hodloh();
-    tsohiur.hodloh(0);
-    onoo.zurah();
-    ami.zurah();
-}
-
-let timer = setInterval(zurah, 10);
-
-document.addEventListener("keydown", keyDownHandler);
-
-function keyDownHandler(e) {
-    if(e.keyCode == 39) {
-        tsohiur.hodloh(5);
+    for(let x of txt){
+        if(x != "a"){
+            newTxt += x;
+        }
     }
-    else if(e.keyCode == 37) {
-        tsohiur.hodloh(-5);
+
+    document.getElementById("forOf").innerHTML = newTxt;
+
+
+    // Билет 3.1 
+
+    let f = Math.floor(Math.random()*6)+1;
+    let g = Math.floor(Math.random()*6)+1;
+
+    document.getElementById("too2").innerHTML = f;
+    document.getElementById("too3").innerHTML = g;
+
+    let ih = Math.max(f,g);
+
+    document.getElementById("max").innerHTML = ih;
+    document.getElementById("max").style.color = "green";
+
+
+    // Билет 3.2 
+
+    let r = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+             "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+    document.getElementById("slice").innerHTML = r.slice(7,11);
+
+    document.getElementById("indexOf").innerHTML = r.indexOf("Dec");
+
+    document.getElementById("splice").innerHTML = r.splice(7,4);
+
+
+    // Билет 3.4, 4.4 - While stop
+
+    function stop(){
+        let utga = "";
+
+        while(utga != "stop" && utga != null){
+            utga = prompt("stop гэвэл зогсоно.");
+        }
     }
-}
+
+
+    // Билет 4.1 
+
+    let k = Math.floor(Math.random()*20)+1;
+    let l = Math.floor(Math.random()*20)+1;
+
+    document.getElementById("too4").innerHTML = k;
+    document.getElementById("too5").innerHTML = l;
+
+    let baga = Math.min(k,l);
+
+    document.getElementById("min").innerHTML = baga;
+    document.getElementById("min").style.color = "red";
+
+
+    // Билет 4.2 
+
+    let m = [10, 20, 30, 40, 20];
+
+    m.shift();
+    document.getElementById("shift").innerHTML = m;
+
+    m.unshift(60);
+    document.getElementById("unshift").innerHTML = m;
+
+    document.getElementById("lastIndexOf").innerHTML = m.lastIndexOf(20);
+
+
+    // Билет 5.1 6.1 
+
+    let nums = [];
+
+    for(let i = 0; i < 10; i++){
+        nums.push(Math.floor(Math.random()*100)+1);
+    }
+
+    document.getElementById("too6").innerHTML = nums;
+
+    let max1 = Math.max(...nums);
+    let min1 = Math.min(...nums);
+
+    let maxIndex = nums.indexOf(max1);
+    let minIndex = nums.indexOf(min1);
+
+    nums[maxIndex] = min1;
+    nums[minIndex] = max1;
+
+    document.getElementById("solison").innerHTML = nums;
+
+
+    // Билет 5.4 
+    for(let i = 1; i < 10; i++){
+        for(let j = 0; j < i; j++){
+            document.getElementById("for1").innerHTML += i;
+        }
+
+        document.getElementById("for1").innerHTML += "<br>";
+    }
+
+
+    // Билет 6.2 
+
+    let s = [10, 20, 30, 40, 50];
+
+    document.getElementById("slice2").innerHTML = s.slice(1,3);
+
+    s.push(60);
+    document.getElementById("push2").innerHTML = s;
+
+    s.pop();
+    document.getElementById("pop2").innerHTML = s;
+
+
+    // Билет 6.3
+
+    function urjih(){
+        let a = Number(document.getElementById("n1").value);
+        let b = Number(document.getElementById("n2").value);
+
+        let c = a*b;
+
+        document.getElementById("result2").innerHTML = c;
+    }
+
+
+    // Билет 6.4 
+
+    for(let i = 10; i > 1; i--){
+        for(let j = 1; j < i; j++){
+            document.getElementById("for2").innerHTML += j;
+        }
+
+        document.getElementById("for2").innerHTML += "<br>";
+    }
 
 </script>
 </body>
 </html>
-    
