@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        #element {
+            width: 200px;
+            height: 100px;
+            background-color: pink;
+            margin: 10px;
+        }
+
+        #medeelel {
+            width: 300px;
+            height: 200px;
+            background-color: lightgray;
+            padding: 20px;
+        }
+        td {
+            text-align: center;
+            vertical-align: middle;
+}
+    </style>
+</head>
+
+<body onload="achaallah()" onkeydown="tovch(event)">
+
+    <h3>Даалгавар1</h3>
+
+    <input type="text" id="utga" onkeydown="enter(event)">
+    <button onclick="nemeh()">Нэмэх</button>
+
+    <table>
+        <tr>
+            <td></td>
+            <td id="deed"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td id="zuun"></td>
+            <td><div id="element"></div></td>
+            <td id="baruun"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td id="dood"></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <h3>Даалгавар2</h3>
+
+    <div id="medeelel">
+        <h2>Миний мэдээлэл</h2>
+        <p>Нэр: Баасандулам</p>
+        <p>Сургууль: Мандах их сургууль</p>
+        <p>Мэргэжил: Мэдээллийн технологи</p>
+    </div>
+
+    <h3>Даалгавар3</h3>
+    <p id="achaalsan"></p>
+
+    <h3> даалгавар4</h3>
+
+    <button onclick="jijig()">1</button>
+    <button onclick="tom()">2</button>
+
+    <script>
+
+        // 1-р даалгавар
+        function nemeh() {
+            let utga = document.getElementById("utga").value;
+
+            document.getElementById("deed").innerHTML += utga + " ";
+            document.getElementById("dood").innerHTML += utga + " ";
+            document.getElementById("zuun").innerHTML += utga + " ";
+            document.getElementById("baruun").innerHTML += utga + " ";
+
+            document.getElementById("utga").value = "";
+        }
+
+        function enter(event) {
+            if (event.key == "Enter") {
+                nemeh();
+            }
+        }
+
+        // 2-р даалгавар
+        function tovch(event) {
+            let div = document.getElementById("medeelel");
+
+            if (event.key == "b") {
+                div.style.color = "blue";
+            }
+
+            if (event.key == "g") {
+                div.style.color = "green";
+            }
+
+            if (event.key == "r") {
+                div.style.backgroundColor = "red";
+                div.style.color = "white";
+            }
+        }
+
+        // 3-р даалгавар
+        function achaallah() {
+            document.getElementById("achaalsan").innerHTML =
+                "Хуудас ачааллаж байна";
+        }
+
+        // 4-р даалгавар
+        function jijig() {
+            let div = document.getElementById("medeelel");
+
+            div.style.width = "200px";
+            div.style.height = "150px";
+        }
+
+        function tom() {
+            let div = document.getElementById("medeelel");
+
+            div.style.width = "400px";
+            div.style.height = "300px";
+        }
+
+    </script>
+</body>
+</html>

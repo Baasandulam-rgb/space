@@ -1,0 +1,46 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Хоолны жор</title>
+</head>
+<body>
+    <style>
+        .jorCss {
+            width: 200px;
+            height: 350px;
+            background-color: aqua;
+            padding: 10px;
+            margin: 5px;
+            float: left;
+        }
+
+        .jorCss img {
+            width: 100%;
+        }
+    </style>
+
+    <div id="jor"></div>
+
+    <script>
+        let jor = document.getElementById("jor");
+
+        let haih = prompt("Та хайх хоолны нэрээ бичнэ үү");
+
+        let url = "https://forkify-api.jonas.io/api/v2/recipes?search=" + haih;
+
+        fetch(url)
+            .then((res) => res.json())
+            .then((jornuud) => {
+                for (let i = 0; i < 8; i++) {
+                    jor.innerHTML += `
+                        <div class="jorCss">
+                            <h1>${jornuud.data.recipes[i].publisher}</h1>
+                            <img src="${jornuud.data.recipes[i].image_url}" />
+                        </div>
+                    `;
+                }
+            });
+    </script>
+</body>
+</html>
